@@ -20,7 +20,7 @@ Wiki page: [Job-74097](../../../PAGES/Job-74097.md)
 - **Closed boxes:** 52
 - **Wiring (first pass):** 99 connected wire groups from 815 runs
 
-Every curve, box, word and wire group: [1974 - 74097 - B 74097-02-005 - POWER DISTRIBUTION (traced).json](1974%20-%2074097%20-%20B%2074097-02-005%20-%20POWER%20DISTRIBUTION%20%28traced%29.json) (the CAD file: `1974 - 74097 - B 74097-02-005 - POWER DISTRIBUTION (traced).dxf`).
+Every curve, box, word and wire group: [1974 - 74097 - [DWG 74-097-02-005] - POWER DISTRIBUTION (traced).json](1974%20-%2074097%20-%20%5BDWG%2074-097-02-005%5D%20-%20POWER%20DISTRIBUTION%20%28traced%29.json) (the CAD file: `1974 - 74097 - [DWG 74-097-02-005] - POWER DISTRIBUTION (traced).dxf`).
 
 ## Full text
 
@@ -65,5 +65,5 @@ VL
 ## Contents (JSON)
 
 ```json
-{"file":"Consoles/1970-1979/74097/1974 - 74097 - B 74097-02-005 - POWER DISTRIBUTION.jpg","sha256":"db81a05095eec4157c16a0836fce075f6a7d03817545753b32ecebc34ca825a7","kind":"job","models":["74097"],"year":1974,"pages":1,"order":[{"page":1,"title_block":[{"number":"B 74097-02-005","type":"schematic","title":"POWER DISTRIBUTION","date":"SEPT 75","year":1975,"drawn":"PC","checked":"PC"}],"text":["Is Fig 2 5","5 1","9 } 0 5 8 4 1 2","0 6","LO","8 0","2 ~ 4","2","3 2 8","2 & ~","3","3 8 ~ 6","8","BL 8 ~","1 5","W 2 3 1 1","1 J","2 8","8 8 2","K I 5","{","lee 3 3","0 1","8","5 W 8 8"]}],"drawing":{"svg":"_traces/db81a05095eec415.svg","viewBox":[2000,1404],"rotate":90,"number":"74097-02-005","dtype":"02","outlines":"see _traces/db81a05095eec415.svg.gz (in full in the archive copy of this note and its \"(traced).dxf\")","centre_lines":"see _traces/db81a05095eec415.svg.gz (in full in the archive copy of this note and its \"(traced).dxf\")"}}
+{"file":"Consoles/1970-1979/74097/1974 - 74097 - [DWG 74-097-02-005] - POWER DISTRIBUTION.jpg","sha256":"db81a05095eec4157c16a0836fce075f6a7d03817545753b32ecebc34ca825a7","kind":"job","models":["74097"],"year":1974,"pages":1,"order":[{"page":1,"title_block":[{"number":"B 74097-02-005","type":"schematic","title":"POWER DISTRIBUTION","date":"SEPT 75","year":1975,"drawn":"PC","checked":"PC"}],"text":["Is Fig 2 5","5 1","9 } 0 5 8 4 1 2","0 6","LO","8 0","2 ~ 4","2","3 2 8","2 & ~","3","3 8 ~ 6","8","BL 8 ~","1 5","W 2 3 1 1","1 J","2 8","8 8 2","K I 5","{","lee 3 3","0 1","8","5 W 8 8"]}],"drawing":{"svg":"_traces/db81a05095eec415.svg","viewBox":[2000,1404],"rotate":90,"number":"74097-02-005","dtype":"02","outlines":"see _traces/db81a05095eec415.svg.gz (in full in the archive copy of this note and its \"(traced).dxf\")","centre_lines":"see _traces/db81a05095eec415.svg.gz (in full in the archive copy of this note and its \"(traced).dxf\")"}}
 ```
